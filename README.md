@@ -25,6 +25,17 @@ Recovery:
 
 ## Installation
 
+### Option 1: Interactive REPL (CLI Tool)
+
+```bash
+git clone https://github.com/bilalabdelkadir/mini-sql.git
+cd mini-sql
+go build -o mini-sql .
+./mini-sql
+```
+
+### Option 2: As a Library
+
 ```bash
 go get github.com/bilalabdelkadir/mini-sql/pkg/minisql
 ```
@@ -34,7 +45,6 @@ go get github.com/bilalabdelkadir/mini-sql/pkg/minisql
 ### Interactive REPL
 
 ```bash
-go build -o mini-sql .
 ./mini-sql
 ```
 
