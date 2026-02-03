@@ -1,0 +1,5 @@
+{"Key":"_schema:products","Value":"id,name,price","IsTombstone":false}
+{"Key":"products:1","Value":"{\"id\":\"1\",\"name\":\"Keyboard\",\"price\":\"99\"}","IsTombstone":false}
+{"Key":"products:2","Value":"{\"id\":\"2\",\"name\":\"Mouse\",\"price\":\"49\"}","IsTombstone":false}
+{"Key":"products:3","Value":"{\"id\":\"3\",\"name\":\"Monitor\",\"price\":\"299\"}","IsTombstone":false}
+{"Key":"products:4","Value":"{\"id\":\"4\",\"name\":\"Headphones\",\"price\":\"79\"}","IsTombstone":false}

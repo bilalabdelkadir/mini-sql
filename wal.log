@@ -1,0 +1,2 @@
+{"Key":"_schema:test","Value":"a,b","IsTombstone":false}
+{"Key":"test:1","Value":"{\"a\":\"x\",\"b\":\"y\"}","IsTombstone":false}

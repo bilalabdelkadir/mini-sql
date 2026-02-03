@@ -1,0 +1,3 @@
+{"Key":"_schema:users","Value":"name,age","IsTombstone":false}
+{"Key":"users:1","Value":"{\"age\":\"25\",\"name\":\"bilal\"}","IsTombstone":false}
+{"Key":"users:2","Value":"{\"age\":\"30\",\"name\":\"john\"}","IsTombstone":false}
